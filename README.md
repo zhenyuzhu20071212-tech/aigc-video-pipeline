@@ -14,6 +14,8 @@ Tooling and notes from producing a 3-minute-20-second AIGC promotional video ("I
 
 - `make_subs_bgm.py` — generates the subtitle file and the BGM bed from the narration text and segment timings
 - `blur_logo.py` — template-tracking blur used to remove a brand logo from a moving shot
+- `build.sh` — the ffmpeg assembly script (keying, overlay, subtitles, watermark, mix)
+- `qa-checklist.md` — the frame-sampling QA checklist run on every final encode
 
 ## Lessons learned
 
