@@ -22,3 +22,8 @@ Tooling and notes from producing a 3-minute-20-second AIGC promotional video ("I
 - Generated clips come back at fixed 10s durations regardless of the requested length — plan segment boundaries around measured durations, not requested ones
 - Verify compliance items (watermark, logos, faces) by sampling frames from the final encode, never from the build log
 - Keep a counting-placeholder voice track so the picture can be locked before the real dub is recorded
+
+
+## Subtitle alignment
+
+`subtitle_align.py` re-anchors subtitle cues to measured narration segment boundaries and merges orphan cues under 0.8s; run with `--demo` for the production-data walkthrough.
